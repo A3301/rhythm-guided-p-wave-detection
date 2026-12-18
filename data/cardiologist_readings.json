@@ -1,0 +1,708 @@
+[
+ {
+  "record": "JS07153",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz I",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   8.072
+  ]
+ },
+ {
+  "record": "09136_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "atrial tachycardia",
+  "av_conduction": "second-degree 2:1",
+  "quality": "good",
+  "marked_p_waves_s": [
+   6.188
+  ]
+ },
+ {
+  "record": "JS10158",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "undetermined",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS12493",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "undetermined",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.936
+  ]
+ },
+ {
+  "record": "JS12511",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "paced rhythm",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   4.956,
+   9.26
+  ]
+ },
+ {
+  "record": "JS12426",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz I",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.032
+  ]
+ },
+ {
+  "record": "16271_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   9.508
+  ]
+ },
+ {
+  "record": "16151_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "high-grade AV block",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.576
+  ]
+ },
+ {
+  "record": "JS12423",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "paced rhythm",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   8.38
+  ]
+ },
+ {
+  "record": "15368_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "high-grade AV block",
+  "quality": "good",
+  "marked_p_waves_s": [
+   5.932
+  ]
+ },
+ {
+  "record": "JS12425",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz I",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.92
+  ]
+ },
+ {
+  "record": "JS12494",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "undetermined",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   8.16
+  ]
+ },
+ {
+  "record": "JS12510",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree 2:1",
+  "quality": "good",
+  "marked_p_waves_s": [
+   5.212
+  ]
+ },
+ {
+  "record": "JS10134",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "other",
+  "quality": "good",
+  "marked_p_waves_s": [
+   9.7
+  ]
+ },
+ {
+  "record": "JS11536",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "first-degree",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.312
+  ]
+ },
+ {
+  "record": "10505_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz I",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   9.104
+  ]
+ },
+ {
+  "record": "JS12996",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "undetermined",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS12500",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.348,
+   8.796,
+   9.288
+  ]
+ },
+ {
+  "record": "JS12431",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "sinus rhythm",
+  "av_conduction": "second-degree Mobitz I",
+  "quality": "good",
+  "marked_p_waves_s": [
+   8.3
+  ]
+ },
+ {
+  "record": "14009_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "atrial tachycardia",
+  "av_conduction": "other",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   9.148
+  ]
+ },
+ {
+  "record": "08911_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.024
+  ]
+ },
+ {
+  "record": "JS12422",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz II",
+  "quality": "good",
+  "marked_p_waves_s": [
+   8.856
+  ]
+ },
+ {
+  "record": "11500_hr",
+  "source": "PTB-XL",
+  "coverage": "partial",
+  "suitable": "no",
+  "atrial_rhythm": "undetermined",
+  "av_conduction": "undetermined",
+  "quality": "poor",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS12512",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "undetermined",
+  "av_conduction": "undetermined",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   3.936
+  ]
+ },
+ {
+  "record": "JS12997",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "other",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS22122",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "undetermined",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "07688_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   8.52
+  ]
+ },
+ {
+  "record": "JS12509",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "good",
+  "marked_p_waves_s": [
+   7.36
+  ]
+ },
+ {
+  "record": "JS12525",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "good",
+  "marked_p_waves_s": [
+   7.34
+  ]
+ },
+ {
+  "record": "JS12433",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.572
+  ]
+ },
+ {
+  "record": "JS12417",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz I",
+  "quality": "good",
+  "marked_p_waves_s": [
+   7.352
+  ]
+ },
+ {
+  "record": "JS12413",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "other",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS12462",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz I",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.18,
+   7.164
+  ]
+ },
+ {
+  "record": "JS12498",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "paced rhythm",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.052
+  ]
+ },
+ {
+  "record": "JS02212",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.156,
+   8.328
+  ]
+ },
+ {
+  "record": "JS22124",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   8.0,
+   8.804
+  ]
+ },
+ {
+  "record": "JS10141",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "sinus tachycardia",
+  "av_conduction": "normal",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   9.004
+  ]
+ },
+ {
+  "record": "JS22120",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "high-grade AV block",
+  "quality": "good",
+  "marked_p_waves_s": [
+   3.416,
+   9.016
+  ]
+ },
+ {
+  "record": "JS12466",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.9
+  ]
+ },
+ {
+  "record": "JS09667",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "other",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS10178",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "atrial flutter",
+  "av_conduction": "undetermined",
+  "quality": "good",
+  "marked_p_waves_s": [
+   7.772
+  ]
+ },
+ {
+  "record": "JS10023",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "sinus tachycardia",
+  "av_conduction": "first-degree",
+  "quality": "good",
+  "marked_p_waves_s": [
+   7.844
+  ]
+ },
+ {
+  "record": "08620_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   3.908
+  ]
+ },
+ {
+  "record": "04827_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "good",
+  "marked_p_waves_s": [
+   7.712
+  ]
+ },
+ {
+  "record": "JS09999",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "atrial tachycardia",
+  "av_conduction": "normal",
+  "quality": "good",
+  "marked_p_waves_s": [
+   8.044
+  ]
+ },
+ {
+  "record": "JS10138",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "other",
+  "quality": "good",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "13938_hr",
+  "source": "PTB-XL",
+  "coverage": "partial",
+  "suitable": "no",
+  "atrial_rhythm": "undetermined",
+  "av_conduction": "undetermined",
+  "quality": "poor",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "02047_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.272
+  ]
+ },
+ {
+  "record": "21748_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "atrial tachycardia",
+  "av_conduction": "undetermined",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.492
+  ]
+ },
+ {
+  "record": "JS10114",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "undetermined",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS10179",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "no",
+  "atrial_rhythm": "atrial fibrillation",
+  "av_conduction": "other",
+  "quality": "acceptable",
+  "marked_p_waves_s": []
+ },
+ {
+  "record": "JS10008",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "sinus rhythm",
+  "av_conduction": "first-degree",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   4.28,
+   7.032
+  ]
+ },
+ {
+  "record": "JS04739",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree 2:1",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.98
+  ]
+ },
+ {
+  "record": "08048_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz II",
+  "quality": "good",
+  "marked_p_waves_s": [
+   9.524
+  ]
+ },
+ {
+  "record": "JS10136",
+  "source": "Chapman-Ningbo",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "atrial tachycardia",
+  "av_conduction": "other",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   6.216
+  ]
+ },
+ {
+  "record": "01222_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "third-degree (complete)",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   8.476
+  ]
+ },
+ {
+  "record": "10300_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree 2:1",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   8.76
+  ]
+ },
+ {
+  "record": "18101_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "sinus tachycardia",
+  "av_conduction": "normal",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   7.968
+  ]
+ },
+ {
+  "record": "21781_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "atrial tachycardia",
+  "av_conduction": "normal",
+  "quality": "acceptable",
+  "marked_p_waves_s": [
+   5.652
+  ]
+ },
+ {
+  "record": "11209_hr",
+  "source": "PTB-XL",
+  "coverage": "complete",
+  "suitable": "yes",
+  "atrial_rhythm": "other",
+  "av_conduction": "second-degree Mobitz II",
+  "quality": "good",
+  "marked_p_waves_s": [
+   6.34
+  ]
+ }
+]

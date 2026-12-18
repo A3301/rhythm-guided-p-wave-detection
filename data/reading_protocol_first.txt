@@ -1,0 +1,8 @@
+You are an independent ECG reader. The attached images show ECGs. Each record has two images: "_a" = 0-5 s, "_b" = 5-10 s, all leads simultaneous. Time labels are every 0.2 s; minor lines every 0.04 s.
+Read the attached images visually. Do not run commands, do not open any other file, do not write code, do not use the web.
+For every record:
+1. readable = false if no discrete P waves can be seen (e.g. atrial fibrillation, flutter, noise); then p_waves = [].
+2. av_conduction: your own judgement.
+3. p_waves: the time (s, to 0.02 s) of the peak of EVERY P wave in the 10 s. Compare leads (II and V1 are usually clearest). Also mark P waves on T waves or ST segments if you can see a deflection there; check every T wave and every long RR interval. The regularity of other P waves may guide where to look, but never mark a P wave you cannot see.
+4. type: conducted = followed by a QRS it conducts to; blocked = not conducted (dropped beat; in complete block or AV dissociation, all P waves); uncertain = unsure that it is a P wave or whether it conducts.
+Return only the JSON. Records in this batch, in image order:

@@ -1,0 +1,5242 @@
+[
+ {
+  "record": "Q2624",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.34,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.9,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 6.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.98,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E00656",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.68,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.08,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.7,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q0800",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.46,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.64,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E04727",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.12,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.86,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.24,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.44,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2013",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.5,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E00399",
+  "source": "georgia",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.62,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.86,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.22,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.7,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 2.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.06,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 4.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.22,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.28,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 7.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.68,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 8.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.12,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.82,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2682",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.12,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.62,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.32,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E06122",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.56,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.74,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q2176",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.6,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1616",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.32,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2180",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.68,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.56,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2046",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.7,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.48,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.7,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.08,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.86,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2884",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.22,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.34,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.86,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q3488",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.62,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.42,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.94,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E04786",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.34,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.86,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.66,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E02973",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.9,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.7,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2530",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.02,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 0.68,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.65,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 3.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.24,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 7.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.56,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.88,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1378",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.12,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.42,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.84,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E07591",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.86,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.86,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.86,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.58,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q0237",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.06,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.36,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q3361",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.94,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.7,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.46,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.22,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.26,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2137",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.9,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.56,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.0,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 9.94,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q1625",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.84,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q3456",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.22,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.56,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E07229",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.94,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.68,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.7,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1014",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.16,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 7.52,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 7.86,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 8.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.56,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E02452",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.42,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.94,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E09658",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.08,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.78,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q0838",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.56,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1744",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 2.06,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 3.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.44,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 6.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.38,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1936",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.6,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E06194",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.56,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.34,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.24,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E03148",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.9,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E10161",
+  "source": "georgia",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 1.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.32,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2761",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.88,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E05182",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.9,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E05183",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.34,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.56,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E05181",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.06,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.58,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2204",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.58,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E09880",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.78,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2523",
+  "source": "cpsc_2018_extra",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.46,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E03207",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.86,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.48,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.98,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E09282",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.1,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 7.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.47,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E02094",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.34,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.76,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 8.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.38,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1424",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.44,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E03150",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.12,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 0.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.08,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.46,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.24,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.02,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.62,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E02608",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.86,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.08,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.34,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.46,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.02,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.6,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q0354",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.12,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.36,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.24,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.84,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q3230",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.48,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.14,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 4.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.06,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.38,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2214",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 1.42,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.22,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.02,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.54,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1554",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.6,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 6.34,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.08,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.98,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E07541",
+  "source": "georgia",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.27,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.49,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.82,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 8.02,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 8.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.56,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E06452",
+  "source": "georgia",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 0.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.56,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.34,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.12,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.9,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.1,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.9,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.68,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.48,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.88,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1635",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.7,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.08,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.9,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q2068",
+  "source": "cpsc_2018_extra",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.9,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.46,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1341",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.34,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.32,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.9,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.48,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E01625",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.22,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 6.3,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 7.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.98,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q0044",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.72,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1195",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.42,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.64,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E09423",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.56,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.46,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.18,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.12,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.88,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2238",
+  "source": "cpsc_2018_extra",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.56,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.8,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q0130",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.42,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.68,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.36,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.28,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 4.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.76,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.06,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.7,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.36,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q0527",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.56,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 1.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.02,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.46,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.5,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E04066",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.42,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.02,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.72,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q1161",
+  "source": "cpsc_2018_extra",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.12,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.9,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.22,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.92,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E07887",
+  "source": "georgia",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.39,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 1.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.16,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.86,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "Q1578",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.02,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.04,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.74,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.22,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.98,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.88,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2778",
+  "source": "cpsc_2018_extra",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.82,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E00757",
+  "source": "georgia",
+  "database_code": "AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.02,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 2.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.19,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.66,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2694",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.5,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.28,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.42,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.04,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.6,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q1627",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.78,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.96,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.7,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.48,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.76,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "E08859",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.38,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.14,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.4,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.16,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 4.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.66,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.48,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2689",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.0,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.22,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 2.88,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.06,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.92,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.78,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.64,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E07230",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.76,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.64,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.86,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 5.9,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.42,
+    "type": "conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q2487",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.02,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 4.74,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.94,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.64,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.82,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E03161",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.32,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.58,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.06,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.56,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 6.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.84,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.6,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.36,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q3355",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.88,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.3,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.72,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.86,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.56,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.28,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.0,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.72,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q3333",
+  "source": "cpsc_2018_extra",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.1,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 2.06,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.7,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.52,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.36,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.16,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.76,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "Q3540",
+  "source": "cpsc_2018_extra",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.26,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.14,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 2.54,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.3,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.06,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.44,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.82,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.2,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.58,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.96,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.34,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.72,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.08,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.48,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.86,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.24,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.62,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.98,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.38,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.78,
+    "type": "uncertain"
+   }
+  ]
+ },
+ {
+  "record": "E04448",
+  "source": "georgia",
+  "database_code": "3AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.6,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 1.26,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.02,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 2.7,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 3.44,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.14,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 4.82,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 5.5,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.2,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 6.84,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 7.54,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 8.18,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 8.8,
+    "type": "non-conducted"
+   },
+   {
+    "time_s": 9.56,
+    "type": "non-conducted"
+   }
+  ]
+ },
+ {
+  "record": "E09018",
+  "source": "georgia",
+  "database_code": "2AVB",
+  "readable": true,
+  "p_waves": [
+   {
+    "time_s": 0.02,
+    "type": "conducted"
+   },
+   {
+    "time_s": 0.68,
+    "type": "conducted"
+   },
+   {
+    "time_s": 1.36,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.1,
+    "type": "conducted"
+   },
+   {
+    "time_s": 2.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 3.52,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.24,
+    "type": "conducted"
+   },
+   {
+    "time_s": 4.92,
+    "type": "conducted"
+   },
+   {
+    "time_s": 5.66,
+    "type": "conducted"
+   },
+   {
+    "time_s": 6.4,
+    "type": "conducted"
+   },
+   {
+    "time_s": 7.1,
+    "type": "uncertain"
+   },
+   {
+    "time_s": 7.8,
+    "type": "conducted"
+   },
+   {
+    "time_s": 8.46,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.18,
+    "type": "conducted"
+   },
+   {
+    "time_s": 9.88,
+    "type": "uncertain"
+   }
+  ]
+ }
+]

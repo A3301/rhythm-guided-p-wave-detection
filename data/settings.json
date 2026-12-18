@@ -1,0 +1,39 @@
+{
+ "wavelet_lead_ii": {
+  "k": "leadII"
+ },
+ "wavelet_vote": {
+  "k": 5
+ },
+ "prominence_lead_ii": {
+  "k": "leadII"
+ },
+ "prominence_vote": {
+  "k": 5
+ },
+ "synthetic_ecg_atrial_clock": {
+  "levels": [
+   0.02,
+   0.05
+  ]
+ },
+ "proposed_evidence_one_level": {
+  "levels": [
+   0.2,
+   0.2
+  ]
+ },
+ "atrial_clock_no_check": {
+  "levels": [
+   0.03,
+   0.2
+  ]
+ },
+ "proposed": {
+  "levels": [
+   0.03,
+   0.2
+  ],
+  "min_ratio": 0.5
+ }
+}
